@@ -114,13 +114,3 @@ Scripts de automatización interactiva con ADB y Python para emulación de event
 - Reparación de PC (120h) y Reparación de Celulares (48h)
 
 ---
-
-## 📊 Estadísticas de GitHub
-
-<div align="center">
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=NachoViz&theme=dracula&locale=es&date_format=j%20M%5B%20Y%5D&card_width=830)](https://git.io/streak-stats)
-
-![Profile Views](https://komarev.com/ghpvc/?username=NachoViz&color=0A66C2)
-
-</div>
